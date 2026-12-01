@@ -27,3 +27,12 @@ This completely eliminated the low gravity. This also allowed for a far simpler 
 I've got to implement ground detection for the player.
 
 After that I will be finished with the player character alongside the first component.
+
+## Log 4
+I've had no real issues with my 2nd component. UI elements are generally very easy to work with and create scripts for.
+(Like creating point system, alongside a timer.)
+
+I do have an issue with my 3rd component. I was able to easily produce simple interactable objects, such as pickups and enemies that delete the player or delete themselves based on tags.
+However I want to create a more complex interaction system, that enables the player at close range, press a key such as 'E' to do an interaction. However it is rather complex.
+
+Either I'll have to focus on it later, or maybe make it my 4th component? And pivot my 3rd component to basic interactive objects such as platforms, enemies and pickups.
