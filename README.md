@@ -36,3 +36,6 @@ I do have an issue with my 3rd component. I was able to easily produce simple in
 However I want to create a more complex interaction system, that enables the player at close range, press a key such as 'E' to do an interaction. However it is rather complex.
 
 Either I'll have to focus on it later, or maybe make it my 4th component? And pivot my 3rd component to basic interactive objects such as platforms, enemies and pickups.
+
+## log 5
+I've finished my 4 components, however I decided to come back and polish the components before producing the final prototype. Issue I've faced again and again is a random unsolvable issue where unity's physics engine will always end not working at all, and it requires completely fresh project to be undone. Its quite the hassle to always try and fix
