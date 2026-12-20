@@ -43,3 +43,12 @@ I've finished my 4 components, however I decided to come back and polish the com
 ## log 6
 It seems like I'll have to create a new repository for component 1 considering I cannot properly fix it without completely remaking the project and github will not allow for massive scale changes even with the git ignore.
 At the very least I've finally finished and finalised my the player script.
+
+## Log 7
+
+Having difficulties with my moving platform component. The current solution used for changing its momentum is rather clumsy. Using an arbitrary X value for it to end up changing directions instead of using points to properly move them.
+My idea of a solution is to use my component 4 enemy pathfinding code as a blueprint and solution for the pathing solution.
+
+I made an attempt using said idea. It did not work for whatever reason. The platform will simply aim for the first waypoint and not update. The code used for enemy routing was not fundamentally tied to other functions of enemy behavior. In spite of this the error persisted.
+
+Even when I copied the script 1 to 1 from the enemy profile, the function did not work.
